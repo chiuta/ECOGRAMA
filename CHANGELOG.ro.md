@@ -11,4 +11,5 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) · [SemVer](htt
 - README în engleză, română, franceză, italiană, spaniolă, portugheză, germană și maghiară: secțiune nouă „Domeniu planificat” (derivată din `docs/issues/`) și date ISO.
 
 ### Adăugat
+- `ecograma_core::stft`: FFT radix-2, STFT/STFT inversă cu overlap-add și `attenuate_rect` (dreptunghi timp–frecvență coborât cu N dB); `ecograma demo-attenuate DB` afișează nivelurile înainte/după pe un semnal sintetic; 6 teste noi. README: relația cu Ecoul Spectral și ecou-spectral-rs (propunere, nedecisă încă de autor).
 - Schelet de workspace (0.1.0-alpha.1): `ecograma-core` cu un modul de pornire testat, `ecograma-cli`, CI, documente pentru contribuitori și primele zece sarcini (`docs/issues/`).

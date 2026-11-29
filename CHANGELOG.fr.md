@@ -11,4 +11,5 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) · [SemVer](htt
 - README en anglais, roumain, français, italien, espagnol, portugais, allemand et hongrois : nouvelle section « Périmètre prévu » (dérivée de `docs/issues/`) et dates ISO.
 
 ### Ajouté
+- `ecograma_core::stft` : FFT radix-2, STFT/STFT inverse avec recouvrement-addition et `attenuate_rect` (rectangle temps–fréquence abaissé de N dB) ; `ecograma demo-attenuate DB` affiche les niveaux avant/après sur un signal synthétique ; 6 nouveaux tests. README : relation avec Ecoul Spectral et ecou-spectral-rs (proposition, pas encore tranchée par l’auteur).
 - Squelette de workspace (0.1.0-alpha.1) : `ecograma-core` avec un module de départ testé, `ecograma-cli`, CI, documents pour les contributeurs et les dix premières tâches (`docs/issues/`).

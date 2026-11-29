@@ -20,6 +20,11 @@ Scheletro iniziale (pre-alfa): il workspace compila e i test passano in CI. Ogni
 
 Nulla di tutto ciò è ancora implementato: ogni voce è un compito aperto in `docs/issues/`.
 
+## Cosa è implementato e relazione con progetti simili
+
+- Implementato e testato in `crates/ecograma-core/src/stft.rs`: FFT radix-2, STFT e STFT inversa con overlap-add, e `attenuate_rect`, che abbassa di N dB un rettangolo tempo–frequenza (bordi netti, senza sfumatura). Test: FFT contro la DFT ingenua, andata e ritorno senza selezione (errore < 1e-6), un tono da 1 kHz abbassato di almeno 40 dB mentre un tono da 2 kHz cambia di meno di 0,1 dB, e una selezione limitata nel tempo. `cargo run -p ecograma-cli -- demo-attenuate 40` stampa i livelli prima/dopo su un segnale sintetico. Verificato solo su segnali sintetici, non su registrazioni reali. Ancora aperti: I/O WAV, vista egui, selezione a lazo, riparazione, de-hum, plug-in.
+- Stesso ambito, tre progetti. [Ecoul Spectral](https://github.com/chiuta/EcoulSpectral) è l’editor di spettrogrammi funzionante in un solo file HTML (selezione tempo–frequenza, rimozione/isolamento, riduzione del rumore, esportazione WAV). ECOGRAMA e [ecou-spectral-rs](https://github.com/chiuta/ecou-spectral-rs) sono due inizi nativi in Rust con ambiti sovrapposti (STFT, selezione di regioni, riduzione del rumore). Proposta, non ancora decisa dall’autore: ECOGRAMA è il nucleo DSP e l’editor comuni; ecou-spectral-rs conserva solo ciò che gli è proprio (plug-in come la riduzione del rumore per sottrazione spettrale e il rilevamento della voce, più lo schema dei dati) e dipende dal nucleo ECOGRAMA invece di scrivere una propria STFT. Fino alla decisione, evita il lavoro doppio e controlla prima l’altro repository.
+
 ## Compilare e testare
 
 ```bash

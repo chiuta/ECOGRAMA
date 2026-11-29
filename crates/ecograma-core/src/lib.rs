@@ -1,5 +1,7 @@
 //! ECOGRAMA core: windowing and a reference (naive) spectrum used to test faster implementations.
 
+pub mod stft;
+
 use std::f64::consts::PI;
 
 /// Periodic Hann window of length `n`.
