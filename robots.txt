@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ecograma.chiuta.ro/sitemap.xml
