@@ -49,6 +49,7 @@ Verificări rulate local (18 dec. 2026):
 
 - cargo fmt --check, cargo clippy --workspace --all-targets -D warnings și cargo test --workspace: ok (toolchain stable 1.97.0).
 - `cargo audit`: rulat, 0 vulnerabilități — vezi secțiunea „Audit dependențe” de mai jos; dependențele sunt urmărite și prin Dependabot.
+- Pagina web (`index.html`): scoruri Lighthouse 12.8.2 măsurate la 18 dec. 2026 pe un server local, fără compresie, cu emulare mobilă și rețea 4G încetinită: performanță 95, accesibilitate 100, bune practici 100, SEO 92. Dialogul „Calitate și securitate” se deschide cu `index.html?calitate` sau `#calitate` și arată aceste scoruri împreună cu verificări făcute chiar în browserul tău.
 - Raportarea vulnerabilităților: vezi [SECURITY.md](SECURITY.md) (alexio@trom.tf).
 
 ## Audit dependențe
