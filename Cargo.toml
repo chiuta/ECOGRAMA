@@ -3,7 +3,7 @@ resolver = "2"
 members = ["crates/ecograma-core", "crates/ecograma-cli"]
 
 [workspace.package]
-version = "0.1.0-alpha.1"
+version = "0.1.0-alpha.2"
 edition = "2024"
 rust-version = "1.88"
 license = "Apache-2.0"
@@ -11,7 +11,7 @@ authors = ["Alexio"]
 repository = "https://github.com/chiuta/ECOGRAMA"
 
 [workspace.dependencies]
-ecograma-core = { path = "crates/ecograma-core", version = "0.1.0-alpha.1" }
+ecograma-core = { path = "crates/ecograma-core", version = "0.1.0-alpha.2" }
 
 [profile.release]
 opt-level = 3

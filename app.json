@@ -2,8 +2,8 @@
   "schema": 1,
   "slug": "ecograma",
   "name": "ECOGRAMA — Spectrogram editor and audio restoration: select on the spectrogram, repair, export",
-  "version": "0.1.0-alpha.1",
-  "updated": "2026-11-22",
+  "version": "0.1.0-alpha.2",
+  "updated": "2026-12-26",
   "description": "Spectrogram editor and audio restoration: select on the spectrogram, repair, export",
   "egress": [],
   "permissions": [
@@ -12,7 +12,7 @@
   ],
   "storageKeys": [],
   "sizeBytes": 279061,
-  "sha256": "cf5f65ad1254c606c77474c694a0cfc81cd2909323d00daf64d01c670eadf027",
+  "sha256": "be38664c534b25f775cb2d29712bea7c3420f5e2a8e4df7d863d3b548d7c6c4a",
   "csp": {
     "present": true,
     "directives": {
